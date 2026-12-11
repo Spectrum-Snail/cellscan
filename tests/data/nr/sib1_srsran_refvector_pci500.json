@@ -1,0 +1,14 @@
+{
+  "payload_bytes": 84,
+  "message": "systemInformationBlockType1",
+  "plmn-IdentityInfoList": [
+    {
+      "plmn-IdentityList": [
+        {"mcc": [0, 0, 1], "mnc": [0, 1]}
+      ],
+      "trackingAreaCode": "000000000000000001100100",
+      "cellIdentity": "000000000001001000110100010100000001",
+      "cellReservedForOperatorUse": "notReserved"
+    }
+  ]
+}

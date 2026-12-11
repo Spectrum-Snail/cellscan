@@ -1,0 +1,11 @@
+./cell_search: invalid option -- '-'
+Active RF plugins: libsrsran_rf_uhd.so libsrsran_rf_soapy.so libsrsran_rf_blade.so libsrsran_rf_zmq.so
+Inactive RF plugins: 
+Usage: ./cell_search [agsendtvb] -b band
+	-a RF args [Default ]
+	-d RF devicename [Default ]
+	-g RF gain [Default 70.00 dB]
+	-s earfcn_start [Default All]
+	-e earfcn_end [Default All]
+	-n nof_frames_total [Default 100]
+	-v [set srsran_verbose to debug, default none]

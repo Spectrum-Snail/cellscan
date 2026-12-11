@@ -1,0 +1,15 @@
+{
+  "synthetic_6prb": {
+    "source": "synthetic: generated at test time by srsRAN pdsch_enodeb -p 6 -c 101 -n 40 -l 0.5 (first 230400 samples); see tests/test_lte_cellsearch.py::_synthetic_6prb_int16",
+    "scale": 12637.158186248049,
+    "samples": 230400,
+    "sample_rate_hz": 1920000.0
+  },
+  "noise_terminated": {
+    "source": "synthetic: generated at test time from numpy default_rng(20261102) complex Gaussian noise; see tests/test_lte_cellsearch.py::_noise_terminated_int16",
+    "scale": 1743.0113179476843,
+    "samples": 230400,
+    "sample_rate_hz": 1920000.0,
+    "sha256": "94016cd827b9a9dccf8d72476871ba33174f6d02f4c1da7c546ddc752edfb795"
+  }
+}

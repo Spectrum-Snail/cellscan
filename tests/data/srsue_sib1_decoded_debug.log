@@ -1,0 +1,39 @@
+Found Cell:  Mode=FDD, PCI=100, PRB=75, Ports=2, CP=Normal, CFO=0.3 KHz
+Found PLMN:  Id=00107, TAC=1
+{"cellIdentity":"0000000000000000000100000010","cellBarred":"notBarred","freqBandIndicator":3}
+[PHY] SYNC: Receiving from radio.
+[RRC] MEAS: synthetic sample
+Error receiving samples
+[PHY] SYNC: Receiving from radio.
+[RRC] MEAS: synthetic sample
+Error receiving samples
+[PHY] SYNC: Receiving from radio.
+[RRC] MEAS: synthetic sample
+Error receiving samples
+[PHY] SYNC: Receiving from radio.
+[RRC] MEAS: synthetic sample
+Error receiving samples
+[PHY] SYNC: Receiving from radio.
+[RRC] MEAS: synthetic sample
+Error receiving samples
+[PHY] SYNC: Receiving from radio.
+[RRC] MEAS: synthetic sample
+Error receiving samples
+[PHY] SYNC: Receiving from radio.
+[RRC] MEAS: synthetic sample
+Error receiving samples
+[PHY] SYNC: Receiving from radio.
+[RRC] MEAS: synthetic sample
+Error receiving samples
+[PHY] SYNC: Receiving from radio.
+[RRC] MEAS: synthetic sample
+Error receiving samples
+[PHY] SYNC: Receiving from radio.
+[RRC] MEAS: synthetic sample
+Error receiving samples
+[PHY] SYNC: Receiving from radio.
+[RRC] MEAS: synthetic sample
+Error receiving samples
+[PHY] SYNC: Receiving from radio.
+[RRC] MEAS: synthetic sample
+Error receiving samples

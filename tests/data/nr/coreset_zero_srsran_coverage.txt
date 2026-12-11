@@ -1,0 +1,6 @@
+external/srsRAN_4G/lib/src/phy/common/phy_common_nr.c:704: Reserved case ssb_scs=30kHz, pdcch_scs=15kHz, idx=11
+external/srsRAN_4G/lib/src/phy/common/phy_common_nr.c:697: Unhandled case ssb_scs=30kHz, pdcch_scs=30kHz
+ssb_scs=15 pdcch_scs=15 coreset0_idx=11 -> rc=0 duration=3 nof_rb=48 offset_rb=85
+ssb_scs=15 pdcch_scs=30 coreset0_idx=11 -> rc=0 duration=2 nof_rb=48 offset_rb=30
+ssb_scs=30 pdcch_scs=15 coreset0_idx=11 -> rc=-1
+ssb_scs=30 pdcch_scs=30 coreset0_idx=11 -> rc=-1

@@ -1,0 +1,10 @@
+Usage: ./synch_file [olntsNfcv] -i input_file
+	-o output_file [Default abs_corr.txt]
+	-l frame_length [Default 9600]
+	-n number of frames [Default 100]
+	-t correlation threshold [Default 25]
+	-s symbol_sz [Default 128]
+	-N out_N_id_2 [Default 0]
+	-f force_N_id_2 [Default -1]
+	-c force_cfo [Default disabled]
+	-v srsran_verbose

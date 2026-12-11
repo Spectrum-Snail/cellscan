@@ -1,0 +1,4 @@
+Found Cell:  Mode=FDD, PCI=7, PRB=150, Ports=1, CP=Normal, CFO=0.1 KHz
+Found Cell:  Mode=FDD, PCI=112, PRB=100, Ports=2, CP=Normal, CFO=0.3 KHz
+Found PLMN:  Id=00105, TAC=2
+{"cellIdentity":"0000000000000000000100000010","cellBarred":"notBarred","freqBandIndicator":3}

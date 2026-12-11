@@ -1,0 +1,54 @@
+cellscan
+Copyright (C) 2026 The cellscan authors
+
+This program is free software: you can redistribute it and/or modify it
+under the terms of the GNU Affero General Public License as published by the
+Free Software Foundation, either version 3 of the License, or (at your
+option) any later version. See LICENSE for the full text.
+
+SPDX-License-Identifier: AGPL-3.0-or-later
+
+
+Third-party components
+======================
+
+srsRAN_4G
+  Copyright 2013-2023 Software Radio Systems Limited.
+  Licence: GNU AGPL v3 or later (with the exceptions listed in srsRAN_4G's
+  own COPYRIGHT file).
+  https://github.com/srsran/srsRAN_4G, used at commit
+  6bcbd9e5bf8686aa7085202cd847c5ddd64a9c16 (scripts/build_srsran.sh).
+  The C/C++ helpers under tools/ link srsRAN_4G's static libraries. These
+  helpers contain code adapted from srsRAN_4G; each file names its source:
+    tools/lte_cellsearch_file/lte_cellsearch_file.c
+      (lib/examples/cell_search.c, lib/examples/rf_utils.c)
+    tools/nr_ssb_windows_file/nr_ssb_windows_file.c
+      (lib/src/phy/sync/test/ssb_file_test.c)
+    tools/lte_sib1_file/lte_sib1_file.cc
+      (lib/examples/pdsch_ue.c, lib/examples/cell_search.c)
+    tools/nr_sib1_file/nr_sib1_file.c
+      (lib/src/phy/sync/test/ssb_file_test.c,
+       lib/src/phy/ue/test/ue_dl_nr_file_test.cc)
+  srsRAN_4G programs (srsue, pdsch_ue, cell_search, ssb_file_test and others)
+  are also run as separate processes. Some test fixtures under tests/data are
+  text output of srsRAN_4G programs or derived from its reference vectors.
+
+gr-gsm
+  Licence: GNU GPL v3 or later.
+  https://github.com/bkerler/gr-gsm, branch maint-3.10_with_multiarfcn,
+  commit a5e61786ad9b57f12a97a83c7d4c1743b5eb34ff (scripts/build_grgsm.sh).
+  Run as a separate process (grgsm_decode); not linked. Some test fixtures
+  under tests/data are synthetic files in the format of its output.
+
+UHD (optional, `uhd` extra)
+  Licence: GNU GPL v3 or later. Ettus Research / National Instruments.
+  Imported only by tools/uhd_capture.py, which runs as a separate process.
+
+3GPP specifications
+  3GPP specifications are copyright of the
+  3GPP Organizational Partners (ARIB, ATIS, CCSA, ETSI, TSDSI, TTA, TTC).
+  Constants throughout cellscan/model cite the 3GPP specifications they are
+  taken from.
+
+Python dependencies (installed separately, not distributed here):
+  numpy (BSD-3-Clause), scipy (BSD-3-Clause), pycrate (LGPL-2.1 or later), pytest (MIT).

@@ -1,0 +1,4 @@
+# Synthetic second PCI used by the multi-cell grouping tests.
+[INFO]: measure - search pci=202 rsrp=-68.0 epre=-64.0 n0=-66.0 snr=-2.0 cfo=+80.0 cfo_max=13900 delay=+1000.0
+[INFO]: search - t_offset=15360 pci=202 payload=[29 f4 ac ] sfn_lsb=2 ssb_idx=0 k_ssb_msb=1 hrf=0  crc=OK
+[INFO]: PBCH-MIB: sfn=322 ssb_idx=0 hrf=n scs=30 ssb_offset=31 dmrs_typeA_pos=pos2 coreset0=9 ss0=5 barred=n intra_freq_reselection=y spare=0

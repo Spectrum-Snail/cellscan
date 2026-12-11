@@ -1,0 +1,3 @@
+[INFO]: measure - search pci=204 rsrp=-88.0 epre=-63.0 n0=-63.0 snr=-12.0 cfo=+30.0 cfo_max=13900 delay=+1000.0
+[INFO]: search - t_offset=0 pci=0 payload=[00 00 00 ] sfn_lsb=0 ssb_idx=0 k_ssb_msb=0 hrf=0  crc=KO
+[INFO]: PBCH-MIB: sfn=0 ssb_idx=0 hrf=n scs=15 ssb_offset=0 dmrs_typeA_pos=pos2 coreset0=0 ss0=0 barred=y intra_freq_reselection=y spare=0

@@ -1,0 +1,18 @@
+{
+  "captures": [
+    {
+      "core:datetime": "2000-01-01T00:00:00Z",
+      "core:frequency": 1845000000.0,
+      "core:sample_start": 0
+    }
+  ],
+  "annotations": [
+    {
+      "core:sample_start": 0,
+      "core:sample_count": 100,
+      "ota:quality_passed": true,
+      "ota:dropped_sample_count": 0,
+      "ota:stream_unstable": false
+    }
+  ]
+}

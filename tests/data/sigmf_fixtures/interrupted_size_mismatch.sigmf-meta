@@ -1,0 +1,35 @@
+{
+  "global": {
+    "core:datatype": "cf32_le",
+    "core:sample_rate": 1920000.0,
+    "core:num_channels": 1,
+    "ota:actual_sample_rate_hz": 1920000.0,
+    "ota:requested_sample_rate_hz": 1920000.0,
+    "ota:actual_rate_verified": true,
+    "ota:selected_decimation": "1 / 32",
+    "ota:receiver_mode": "raw",
+    "ota:device_model": "EXAMPLE DEVICE",
+    "ota:device_serial": "EXAMPLE-0001",
+    "ota:sample_count": 100,
+    "ota:agc_enabled": false
+  },
+  "captures": [
+    {
+      "core:datetime": "2000-01-01T00:00:00Z",
+      "core:frequency": 1845000000.0,
+      "core:sample_start": 0
+    }
+  ],
+  "annotations": [
+    {
+      "core:sample_start": 0,
+      "core:sample_count": 100,
+      "ota:quality_passed": true,
+      "ota:dropped_sample_count": 0,
+      "ota:stream_unstable": false,
+      "ota:clipping_ratio": 0.0,
+      "ota:rms_dbfs": -70.0,
+      "ota:peak_dbfs": -60.0
+    }
+  ]
+}

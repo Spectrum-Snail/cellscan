@@ -1,0 +1,63 @@
+{
+  "description": "Soft-decision BCH transport-channel BER against AWGN, M13 Stage A. Encode a random 246-bit transport block (TS 25.302 Table A.1) through the TS 25.212 \u00a74.2 chain, map bits to +-1 per TS 25.213 \u00a75.1.1.1, add real AWGN, decode. Eb is energy per transport-block bit, so the rate scaling the SNR is 246/540. Counts, not rates, are stored so the fixture can be compared exactly; the sweep is seeded and reproducible.",
+  "generated_by": "tests/test_wcdma_bch_codec.py::run_ber_sweep",
+  "seed": 20250824,
+  "blocks_per_point": 300,
+  "transport_block_bits": 246,
+  "coded_bits": 540,
+  "code_rate": 0.45555555555555555,
+  "ebno_db": [
+    -3.0,
+    -2.0,
+    -1.0,
+    0.0,
+    1.0,
+    2.0,
+    3.0
+  ],
+  "bit_errors": [
+    34864,
+    33319,
+    27931,
+    16994,
+    4543,
+    536,
+    5
+  ],
+  "block_errors": [
+    300,
+    300,
+    300,
+    291,
+    182,
+    36,
+    1
+  ],
+  "undetected_errors": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "ber": [
+    0.4724119241192412,
+    0.4514769647696477,
+    0.3784688346883469,
+    0.2302710027100271,
+    0.06155826558265583,
+    0.007262872628726287,
+    6.775067750677507e-05
+  ],
+  "bler": [
+    1.0,
+    1.0,
+    1.0,
+    0.97,
+    0.6066666666666667,
+    0.12,
+    0.0033333333333333335
+  ]
+}

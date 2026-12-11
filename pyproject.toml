@@ -1,0 +1,46 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+[project]
+name = "cellscan"
+version = "0.1.0"
+description = "Orchestrator for cellular downlink identification from SDR captures and SigMF recordings, driving srsRAN_4G and gr-gsm"
+requires-python = ">=3.12"
+license = "AGPL-3.0-or-later"
+license-files = ["LICENSE", "NOTICE"]
+dependencies = [
+    "numpy",
+    "scipy>=1.11.2",
+    "pycrate==0.8.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+uhd = ["uhd"]
+# Optional server dependencies for installations that include the GUI.
+gui = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "websockets>=12",
+    "httpx>=0.27",
+]
+
+[project.scripts]
+cellscan = "cellscan.cli:main"
+
+[build-system]
+requires = ["setuptools>=77"]  # PEP 639 SPDX licence field
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["cellscan*", "tools*"]
+
+[tool.setuptools.package-data]
+"cellscan.decoders.lte" = ["ue.conf.template"]
+
+[tool.pytest.ini_options]
+markers = [
+    "requires_ota_backend: needs the private OTA capture backend",
+    "hardware: requires physical SDR hardware; skipped by default",
+]
+addopts = "-m 'not hardware'"

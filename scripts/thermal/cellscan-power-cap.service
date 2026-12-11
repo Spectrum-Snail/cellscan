@@ -1,0 +1,20 @@
+# Applies the cellscan RAPL package power cap at boot, before thermald starts.
+# Install (as root):
+#   install -m 0755 scripts/thermal/apply_power_cap.sh /usr/local/sbin/cellscan-apply-power-cap
+#   install -m 0644 scripts/thermal/cellscan-power-cap.service /etc/systemd/system/
+#   systemctl daemon-reload && systemctl enable --now cellscan-power-cap.service
+# Edit the PL1/PL2 watts on ExecStart to taste. Whether thermald then keeps the
+# value is UNVERIFIED: run `apply_power_cap.sh --verify 300` under load.
+# See docs/THERMAL_POWER_CAP.md.
+[Unit]
+Description=cellscan RAPL package power cap (PL1/PL2)
+Before=thermald.service
+After=sysinit.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/sbin/cellscan-apply-power-cap 125 150
+
+[Install]
+WantedBy=multi-user.target

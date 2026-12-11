@@ -1,0 +1,88 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+name: Tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -e ".[dev]"
+      - run: python -m pytest tests/ -q
+
+  build-tools:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-24.04
+    env:
+      CELLSCAN_BUILD_JOBS: '2'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install build dependencies
+        # build_srsran.sh invokes git, cmake and make, with automatic dependency
+        # detection; it does not supply a definitive apt package list.
+        # Proposed Ubuntu packages for that build and the tools/ link inputs:
+        # libfftw3-dev: fftw3f; libmbedtls-dev: mbedcrypto; libsctp-dev: sctp;
+        # libfmt-dev: the NR ASN.1 driver's -lfmt.
+        # libboost-program-options-dev and libconfig++-dev are proposed for
+        # srsRAN's applications; libuhd-dev supplies optional UHD detection.
+        # This package list needs validation by the manual build on Ubuntu.
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            build-essential cmake git pkg-config \
+            libfftw3-dev libmbedtls-dev libsctp-dev libfmt-dev \
+            libboost-program-options-dev libconfig++-dev libuhd-dev
+      - run: pip install -e ".[dev]"
+      - name: Read the pinned srsRAN commit
+        id: srsran
+        shell: bash
+        run: |
+          python - <<'PY'
+          import os
+          import pathlib
+          import re
+
+          script = pathlib.Path('scripts/build_srsran.sh').read_text()
+          commit = re.search(r'^SRSRAN_COMMIT="([0-9a-f]{40})"$', script, re.M)
+          if commit is None:
+              raise SystemExit('Cannot read the pinned srsRAN commit')
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
+              output.write(f'commit={commit.group(1)}\n')
+          PY
+      - name: Prepare source before restoring the build cache
+        # Restoring build/ into an otherwise absent source directory would
+        # make build_srsran.sh's git clone fail on a non-empty destination.
+        run: |
+          mkdir -p external
+          git clone https://github.com/srsran/srsRAN_4G.git external/srsRAN_4G
+          git -C external/srsRAN_4G checkout '${{ steps.srsran.outputs.commit }}'
+      - uses: actions/cache@v4
+        with:
+          path: external/srsRAN_4G/build
+          key: srsran-${{ runner.os }}-${{ runner.arch }}-ubuntu24-${{ steps.srsran.outputs.commit }}-v1
+      - name: Build srsRAN and in-repo helpers
+        # gr-gsm is a separate, untested installation route, not a tools/
+        # helper. The regular suite does not require its system installation.
+        run: |
+          bash scripts/build_srsran.sh
+          bash scripts/build_lte_cellsearch_file.sh
+          bash scripts/build_lte_sib1_file.sh
+          bash scripts/build_gen_lte_sib1_synth.sh
+          bash scripts/build_nr_ssb_windows_file.sh
+          bash scripts/build_nr_sib1_file.sh
+          bash scripts/build_nr_sib1_asn1.sh
+      - name: Test with built binaries
+        run: python -m pytest tests/ -q

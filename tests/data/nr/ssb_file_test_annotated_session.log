@@ -1,0 +1,13 @@
+# Synthetic tool transcript
+$ ssb_file_test -i synthetic.cf32
+[INFO]: measure - search pci=500 rsrp=-68.0 epre=-64.0 n0=-66.0 snr=-2.0 cfo=+80.0 cfo_max=13900 delay=+1000.0
+[INFO]: search - t_offset=15360 pci=500 payload=[05 f0 00 ] sfn_lsb=4 ssb_idx=0 k_ssb_msb=1 hrf=0  crc=OK
+[INFO]: PBCH-MIB: sfn=36 ssb_idx=0 hrf=n scs=15 ssb_offset=31 dmrs_typeA_pos=pos2 coreset0=0 ss0=0 barred=y intra_freq_reselection=y spare=0
+# A failed window followed by a decoded window
+$ ssb_file_test -i synthetic-window.cf32
+[INFO]: measure - search pci=201 rsrp=-88.0 epre=-63.0 n0=-63.0 snr=-10.0 cfo=+30.0 cfo_max=13900 delay=+1000.0
+[INFO]: search - t_offset=0 pci=0 payload=[00 00 00 ] sfn_lsb=0 ssb_idx=0 k_ssb_msb=0 hrf=0  crc=KO
+[INFO]: PBCH-MIB: sfn=0 ssb_idx=0 hrf=n scs=15 ssb_offset=0 dmrs_typeA_pos=pos2 coreset0=0 ss0=0 barred=y intra_freq_reselection=y spare=0
+[INFO]: measure - search pci=201 rsrp=-68.0 epre=-64.0 n0=-66.0 snr=-2.0 cfo=+80.0 cfo_max=13900 delay=+3000.0
+[INFO]: search - t_offset=46080 pci=201 payload=[41 f4 ac ] sfn_lsb=4 ssb_idx=0 k_ssb_msb=1 hrf=0  crc=OK
+[INFO]: PBCH-MIB: sfn=516 ssb_idx=0 hrf=n scs=30 ssb_offset=31 dmrs_typeA_pos=pos2 coreset0=9 ss0=5 barred=n intra_freq_reselection=y spare=0

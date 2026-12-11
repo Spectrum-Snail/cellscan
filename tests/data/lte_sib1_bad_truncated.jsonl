@@ -1,0 +1,10 @@
+{"event":"start","schema":1,"tool":"lte_sib1_file","pci":101,"prb":50,"rate_hz":15360000,"frame_type":"fdd","cfo_hint_hz":null,"max_frames":null,"warmup":false}
+{"event":"mib","index":1,"sfn":64,"prb":50,"ports":4,"phich_length":"normal","phich_resources":"1","cfo_hz":12.5,"sample_offset":0,"sf0_start_sample":128,"snr_db":10.0,"sfn_checked":false}
+{"event":"mib","index":2,"sfn":65,"prb":50,"ports":4,"phich_length":"normal","phich_resources":"1","cfo_hz":12.5,"sample_offset":0,"sf0_start_sample":153728,"snr_db":10.0,"sfn_checked":true}
+{"event":"mib","index":3,"sfn":66,"prb":50,"ports":4,"phich_length":"normal","phich_resources":"1","cfo_hz":12.5,"sample_offset":0,"sf0_start_sample":307328,"snr_db":10.0,"sfn_checked":true}
+{"event":"sib1_attempt","index":1,"sfn":66,"dci_found":true,"rv":0,"mcs":2,"tbs":144,"crc_ok":true,"snr_db":10.0}
+{"event":"sib1","occasion_index":1,"sfn":66,"rv":0,"plmns":[{"mcc":"001","mnc":"07","mcc_present":true,"reserved_for_operator":"notReserved"}],"tac":1,"cell_identity":257,"cell_barred":"notBarred","intra_freq_reselection":"allowed","freq_band_indicator":3,"tdd_cfg":null,"payload_hex":"4040040f00010000101814211081044c23a1"}
+{"event":"mib","index":4,"sfn":67,"prb":50,"ports":4,"phich_length":"normal","phich_resources":"1","cfo_hz":12.5,"sample_offset":0,"sf0_start_sample":460928,"snr_db":10.0,"sfn_checked":true}
+{"event":"mib","index":5,"sfn":68,"prb":50,"ports":4,"phich_length":"normal","phich_resources":"1","cfo_hz":12.5,"sample_offset":0,"sf0_start_sample":614528,"snr_db":10.0,"sfn_checked":true}
+{"event":"sib1_attempt","index":2,"sfn":68,"dci_found":true,"rv":0,"mcs":2,"tbs":144,"crc_ok":true,"snr_db":10.0}
+{"event":"mib","index":6,"sfn":69,"prb":50,"ports":4,"phich_length":"normal","phich_resources":"1","cfo_hz":12.5,"sample_offset":0,"sf0_start_sample":768128,"snr_db":10.0,"sfn_checked":true}

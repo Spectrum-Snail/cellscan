@@ -1,0 +1,354 @@
+{
+ "produced_by": "tests/data/wcdma/make_synthetic_wcdma_fixtures.py",
+ "note": "Synthetic: every payload is encoded by rrc_asn1 for invented PLMN 001/05, 07, 99.",
+ "captures": [
+  {
+   "capture": "synthetic_r1_carrier_a",
+   "control": false,
+   "cells": [
+    {
+     "psc": 101,
+     "identity": {
+      "complete": true,
+      "notes": [],
+      "plmn": "00105",
+      "lac": 257,
+      "cell_identity": 257,
+      "cn_domain": {
+       "cs": {
+        "t3212_decihours": 10
+       }
+      }
+     },
+     "sib1_payloads_distinct": [
+      "040405085009103014"
+     ],
+     "sib3_payloads_distinct": [
+      "0000040480c41051dc"
+     ],
+     "sfn": {
+      "n_agree": 12,
+      "n_disagree": 0
+     }
+    },
+    {
+     "psc": 102,
+     "identity": {
+      "complete": true,
+      "notes": [],
+      "plmn": "00105",
+      "lac": 257,
+      "cell_identity": 258,
+      "cn_domain": {
+       "cs": {
+        "t3212_decihours": 10
+       }
+      }
+     },
+     "sib1_payloads_distinct": [
+      "040405085009103014"
+     ],
+     "sib3_payloads_distinct": [
+      "0000040880c41051dc"
+     ],
+     "sfn": {
+      "n_agree": 12,
+      "n_disagree": 0
+     }
+    }
+   ]
+  },
+  {
+   "capture": "synthetic_r1_carrier_b",
+   "control": false,
+   "cells": [
+    {
+     "psc": 103,
+     "identity": {
+      "complete": true,
+      "notes": [],
+      "plmn": "00107",
+      "lac": 258,
+      "cell_identity": 513,
+      "cn_domain": {
+       "cs": {
+        "t3212_decihours": 20
+       }
+      }
+     },
+     "sib1_payloads_distinct": [
+      "04040908a009103014"
+     ],
+     "sib3_payloads_distinct": [
+      "0000080480c41051dc"
+     ],
+     "sfn": {
+      "n_agree": 12,
+      "n_disagree": 0
+     }
+    },
+    {
+     "psc": 104,
+     "identity": {
+      "complete": true,
+      "notes": [],
+      "plmn": "00107",
+      "lac": 258,
+      "cell_identity": 514,
+      "cn_domain": {
+       "cs": {
+        "t3212_decihours": 20
+       }
+      }
+     },
+     "sib1_payloads_distinct": [
+      "04040908a009103014"
+     ],
+     "sib3_payloads_distinct": [
+      "0000080880c41051dc"
+     ],
+     "sfn": {
+      "n_agree": 12,
+      "n_disagree": 0
+     }
+    }
+   ]
+  },
+  {
+   "capture": "synthetic_r1_carrier_c",
+   "control": false,
+   "cells": [
+    {
+     "psc": 105,
+     "identity": {
+      "complete": true,
+      "notes": [],
+      "plmn": "00199",
+      "lac": 259,
+      "cell_identity": 769,
+      "cn_domain": {
+       "cs": {
+        "t3212_decihours": 60
+       }
+      }
+     },
+     "sib1_payloads_distinct": [
+      "04040d09e009103014"
+     ],
+     "sib3_payloads_distinct": [
+      "00000c0480c41051dc"
+     ],
+     "sfn": {
+      "n_agree": 12,
+      "n_disagree": 0
+     }
+    },
+    {
+     "psc": 106,
+     "identity": {
+      "complete": true,
+      "notes": [],
+      "plmn": "00199",
+      "lac": 259,
+      "cell_identity": 770,
+      "cn_domain": {
+       "cs": {
+        "t3212_decihours": 60
+       }
+      }
+     },
+     "sib1_payloads_distinct": [
+      "04040d09e009103014"
+     ],
+     "sib3_payloads_distinct": [
+      "00000c0880c41051dc"
+     ],
+     "sfn": {
+      "n_agree": 12,
+      "n_disagree": 0
+     }
+    }
+   ]
+  },
+  {
+   "capture": "synthetic_r2_carrier_a",
+   "control": false,
+   "cells": [
+    {
+     "psc": 101,
+     "identity": {
+      "complete": true,
+      "notes": [],
+      "plmn": "00105",
+      "lac": 257,
+      "cell_identity": 257,
+      "cn_domain": {
+       "cs": {
+        "t3212_decihours": 10
+       }
+      }
+     },
+     "sib1_payloads_distinct": [
+      "040405085009103014"
+     ],
+     "sib3_payloads_distinct": [
+      "0000040480c41051dc"
+     ],
+     "sfn": {
+      "n_agree": 12,
+      "n_disagree": 0
+     }
+    },
+    {
+     "psc": 102,
+     "identity": {
+      "complete": true,
+      "notes": [],
+      "plmn": "00105",
+      "lac": 257,
+      "cell_identity": 258,
+      "cn_domain": {
+       "cs": {
+        "t3212_decihours": 10
+       }
+      }
+     },
+     "sib1_payloads_distinct": [
+      "040405085009103014"
+     ],
+     "sib3_payloads_distinct": [
+      "0000040880c41051dc"
+     ],
+     "sfn": {
+      "n_agree": 12,
+      "n_disagree": 0
+     }
+    }
+   ]
+  },
+  {
+   "capture": "synthetic_r2_carrier_b",
+   "control": false,
+   "cells": [
+    {
+     "psc": 103,
+     "identity": {
+      "complete": true,
+      "notes": [],
+      "plmn": "00107",
+      "lac": 258,
+      "cell_identity": 513,
+      "cn_domain": {
+       "cs": {
+        "t3212_decihours": 20
+       }
+      }
+     },
+     "sib1_payloads_distinct": [
+      "04040908a009103014"
+     ],
+     "sib3_payloads_distinct": [
+      "0000080480c41051dc"
+     ],
+     "sfn": {
+      "n_agree": 12,
+      "n_disagree": 0
+     }
+    },
+    {
+     "psc": 104,
+     "identity": {
+      "complete": true,
+      "notes": [],
+      "plmn": "00107",
+      "lac": 258,
+      "cell_identity": 514,
+      "cn_domain": {
+       "cs": {
+        "t3212_decihours": 20
+       }
+      }
+     },
+     "sib1_payloads_distinct": [
+      "04040908a009103014"
+     ],
+     "sib3_payloads_distinct": [
+      "0000080880c41051dc"
+     ],
+     "sfn": {
+      "n_agree": 12,
+      "n_disagree": 0
+     }
+    }
+   ]
+  },
+  {
+   "capture": "synthetic_r2_carrier_c",
+   "control": false,
+   "cells": [
+    {
+     "psc": 105,
+     "identity": {
+      "complete": true,
+      "notes": [],
+      "plmn": "00199",
+      "lac": 259,
+      "cell_identity": 769,
+      "cn_domain": {
+       "cs": {
+        "t3212_decihours": 60
+       }
+      }
+     },
+     "sib1_payloads_distinct": [
+      "04040d09e009103014"
+     ],
+     "sib3_payloads_distinct": [
+      "00000c0480c41051dc"
+     ],
+     "sfn": {
+      "n_agree": 12,
+      "n_disagree": 0
+     }
+    },
+    {
+     "psc": 106,
+     "identity": {
+      "complete": true,
+      "notes": [],
+      "plmn": "00199",
+      "lac": 259,
+      "cell_identity": 770,
+      "cn_domain": {
+       "cs": {
+        "t3212_decihours": 60
+       }
+      }
+     },
+     "sib1_payloads_distinct": [
+      "04040d09e009103014"
+     ],
+     "sib3_payloads_distinct": [
+      "00000c0880c41051dc"
+     ],
+     "sfn": {
+      "n_agree": 12,
+      "n_disagree": 0
+     }
+    }
+   ]
+  },
+  {
+   "capture": "synthetic_r1_noise_control",
+   "control": true,
+   "cells": [
+    {
+     "psc": 111,
+     "identity": null,
+     "sib1_payloads_distinct": [],
+     "sib3_payloads_distinct": []
+    }
+   ]
+  }
+ ]
+}

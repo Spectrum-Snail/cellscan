@@ -1,0 +1,13 @@
+{
+  "payload_bytes": 81,
+  "message": "systemInformationBlockType1",
+  "plmn-IdentityInfoList": [
+    {
+      "plmn-IdentityList": [
+        {"mnc": [8, 0]}
+      ],
+      "cellIdentity": "000000000011001000000000000010010001",
+      "cellReservedForOperatorUse": "notReserved"
+    }
+  ]
+}
