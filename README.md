@@ -286,3 +286,11 @@ and [changelog](CHANGELOG.md).
 
 cellscan is licensed under **AGPL-3.0-or-later**. See the [licence](LICENSE)
 and [third-party notices](NOTICE).
+
+For WCDMA broadcast decoding, cellscan depends on [pycrate](https://github.com/pycrate-org/pycrate)
+(LGPL-2.1-or-later), which is installed separately and is neither modified
+nor bundled with cellscan. The LTE and NR native helpers use srsRAN_4G, which
+is obtained and built separately.
+
+cellscan does not bundle 3GPP or ETSI specification documents or standalone
+ASN.1 specification modules in its source tree or Python package.
